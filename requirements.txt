@@ -1,0 +1,9 @@
+# Dependencies for the experiment in this repository.
+# Tested with Python 3.15.2 (see system_info.txt).
+#
+# fragmented_injection_experiment.py uses only the Python standard library
+# (argparse, csv, math, os, random, re, statistics, sys, time, collections),
+# so it needs no extra packages.
+#
+# MAKE_FIGURES_.py draws the figures and needs:
+matplotlib>=3.7
